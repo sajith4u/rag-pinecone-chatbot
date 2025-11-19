@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-pinecone
+langchain-community
+langchain-text-splitters
+pinecone
+python-dotenv
+pypdf  # for PDF loading, add more loaders if needed (e.g., docx, unstructured)
+openai
+tiktoken
